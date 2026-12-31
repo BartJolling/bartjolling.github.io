@@ -8,8 +8,15 @@ I have described my setup using Windows Subsystem for Linux (WSL2)
 
 # development
 
+Tested on Ubuntu 26.04 in WSL2 in Windows 11
+
 ``` bash
-npm imstall
+sudo apt-get update
+sudo apt-get install -y git ruby-full ruby-bundler build-essential zlib1g-dev
+git clone https://github.com/BartJolling/bartjolling.github.io.git
+cd bartjolling.github.io
 bundle install
 bundle exec jekyll serve
 ```
+
+The site is then available at http://localhost:4000
